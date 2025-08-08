@@ -1,0 +1,13 @@
+name: Demo GitHub Action
+
+on:
+  push:
+    branches: [ main, my-feature-branch ]
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print greeting
+        run: echo "👋 Hello from GitHub Actions!"
